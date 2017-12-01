@@ -4,7 +4,7 @@ Use the following setup instructions for the previous versions of the library if
 
 *Library version / git tag:* 1.0.1
 
-* *File:* [DodoDistrib.swift](https://github.com/evgenyneu/Cephalopod/blob/1.0.1/Distrib/CephalopodDistrib.swift)
+* *File:* [CephalopodDistrib.swift](https://github.com/evgenyneu/Cephalopod/blob/1.0.1/Distrib/CephalopodDistrib.swift)
 * *Carthage:* `github "evgenyneu/Cephalopod" ~> 1.0`
 * *CocoaPods:* `pod 'Cephalopod', '~> 1.0'`
 
