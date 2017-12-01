@@ -1,5 +1,13 @@
 Use the following setup instructions for the previous versions of the library if you use an older version of Swift.
 
+## Swift 4.0 Xcode 9.0
+
+*Library version / git tag:* 1.0.1
+
+* *File:* [DodoDistrib.swift](https://github.com/evgenyneu/Cephalopod/blob/1.0.1/Distrib/CephalopodDistrib.swift)
+* *Carthage:* `github "evgenyneu/Cephalopod" ~> 1.0`
+* *CocoaPods:* `pod 'Cephalopod', '~> 1.0'`
+
 ## Swift 2.2
 
 *Library version / git tag:* swift_2
